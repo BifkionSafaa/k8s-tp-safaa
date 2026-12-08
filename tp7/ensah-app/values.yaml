@@ -1,0 +1,33 @@
+api:
+  replicas: 1
+  image:
+    repository: ensah/api
+    tag: "1.0"
+  resources:
+    requests: { cpu: 100m, memory: 128Mi }
+    limits: { cpu: 500m, memory: 256Mi }
+frontend:
+  replicas: 1
+  image:
+    repository: nginx
+    tag: "1.27"
+  resources:
+    requests: { cpu: 50m, memory: 64Mi }
+    limits: { cpu: 200m, memory: 128Mi }
+postgres:
+  storage: 1Gi
+  image:
+    repository: postgres
+    tag: "17"
+  credentials:
+    user: ensah
+    password: ensah
+    db: ensah
+gateway:
+  name: eg
+  namespace: dev
+httproute:
+  enabled: true
+  canary:
+    apiWeight: 90
+    apiV2Weight: 10

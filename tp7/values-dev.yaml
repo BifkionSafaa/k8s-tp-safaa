@@ -1,0 +1,9 @@
+﻿api:
+  replicas: 1
+postgres:
+  storage: 1Gi
+httproute:
+  enabled: true
+  canary:
+    apiWeight: 90
+    apiV2Weight: 10

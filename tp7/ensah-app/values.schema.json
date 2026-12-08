@@ -1,0 +1,27 @@
+﻿{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "api": {
+      "type": "object",
+      "properties": {
+        "replicas": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "image": {
+          "type": "object",
+          "properties": {
+            "tag": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": ["tag"]
+        }
+      },
+      "required": ["replicas", "image"]
+    }
+  },
+  "required": ["api"]
+}

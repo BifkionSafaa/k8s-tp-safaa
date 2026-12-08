@@ -1,0 +1,11 @@
+﻿api:
+  replicas: 3
+  resources:
+    requests: { cpu: 200m, memory: 256Mi }
+    limits: { cpu: 1, memory: 512Mi }
+frontend:
+  replicas: 2
+postgres:
+  storage: 5Gi
+httproute:
+  enabled: false
