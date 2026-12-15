@@ -1,0 +1,12 @@
+﻿api:
+  replicas: 1
+  image:
+    repository: ghcr.io/bifkionsafaa/ensah-api
+    tag: "latest"
+postgres:
+  storage: 1Gi
+httproute:
+  enabled: true
+  canary:
+    apiWeight: 90
+    apiV2Weight: 10
