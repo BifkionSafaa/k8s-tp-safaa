@@ -6,10 +6,7 @@ metadata:
   labels:
     app: api
 spec:
-spec:
-  progressDeadlineSeconds: 30
   replicas: {{ .Values.api.replicas }}
-
   selector:
     matchLabels:
       app: api
@@ -40,7 +37,7 @@ spec:
           readinessProbe:
             httpGet:
               path: /api/health
-              port: 9999
+              port: 8000
             periodSeconds: 5
           livenessProbe:
             httpGet:
