@@ -24,7 +24,7 @@ spec:
         - name: frontend
           image: "{{ .Values.frontend.image.repository }}:{{ .Values.frontend.image.tag }}"
           ports:
-            - containerPort: 80
+            - containerPort: 8080
           resources:
 {{ toYaml .Values.frontend.resources | indent 12 }}
           securityContext:
@@ -42,4 +42,5 @@ spec:
     app: frontend
   ports:
     - port: 80
-      targetPort: 80
+      targetPort: 8080
+
