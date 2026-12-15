@@ -1,8 +1,8 @@
-﻿api:
+api:
   replicas: 1
   image:
     repository: ghcr.io/bifkionsafaa/ensah-api
-    tag: "latest"
+    tag: "49921705f152a00aaccaa740436889a8385ef9e9"
 postgres:
   storage: 1Gi
 httproute:
